@@ -4,6 +4,13 @@ Collection of all valuable GitHub repos related to remote jobs, remote work, dig
 
 This repo serves as a central hub for the sources used (or that can be used) in the RemoteHub Android app and for anyone building remote-work tools.
 
+**For AI Studio**: Look inside the `/sources` folder. All key content is copied there so you don't need to search external repositories.
+
+## Sources Folder (local copies)
+- `sources/awesome-remote-job-README.md` — Snapshot of the original awesome-remote-job
+- `sources/digital-nomads-resources.md` — Digital nomad tools, insurance, finance, visas, etc.
+- `sources/companies-and-job-boards.md` — Aggregated companies + job boards
+
 ## Main / Original Base
 - [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) — The original and most famous curated list of remote jobs and resources (base of our app).
 
@@ -41,4 +48,4 @@ This repo serves as a central hub for the sources used (or that can be used) in 
 The Android app (RemoteHub) currently parses and uses mainly the original `awesome-remote-job` repo.  
 This ecosystem repo collects all the other high-value sources so we can expand the app with more companies, job boards, nomad resources, freelance options, and Work-from-Anywhere jobs.
 
-Feel free to open a PR to add more related repositories.
+Feel free to open a PR to add more related repositories or fuller content copies.
